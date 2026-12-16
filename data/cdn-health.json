@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-15T06:33:15.561Z",
+  "generatedAt": "2026-12-16T04:17:16.045Z",
   "context": "github-actions",
   "scope": "DNS and validated TLS/HEAD from this runner only; not phone media throughput. HTTP403 still means media usability unknown.",
   "changesPlaybackDefault": false,
@@ -10,14 +10,14 @@
       "host": "cn-hk-eq-01-01.bilivideo.com",
       "dns": {
         "ok": true,
-        "elapsedMs": 99,
+        "elapsedMs": 57,
         "A": 1,
         "AAAA": 0
       },
       "tls": {
         "ok": true,
-        "elapsedMs": 581,
-        "tlsMs": 403,
+        "elapsedMs": 660,
+        "tlsMs": 442,
         "status": 403,
         "code": "HEAD_COMPLETED"
       },
@@ -28,14 +28,14 @@
       "host": "cn-hk-eq-01-03.bilivideo.com",
       "dns": {
         "ok": true,
-        "elapsedMs": 88,
+        "elapsedMs": 4,
         "A": 1,
         "AAAA": 0
       },
       "tls": {
         "ok": true,
-        "elapsedMs": 596,
-        "tlsMs": 420,
+        "elapsedMs": 647,
+        "tlsMs": 435,
         "status": 403,
         "code": "HEAD_COMPLETED"
       },
@@ -46,14 +46,14 @@
       "host": "upos-sz-estgoss.bilivideo.com",
       "dns": {
         "ok": true,
-        "elapsedMs": 230,
+        "elapsedMs": 127,
         "A": 1,
         "AAAA": 1
       },
       "tls": {
         "ok": true,
-        "elapsedMs": 975,
-        "tlsMs": 732,
+        "elapsedMs": 804,
+        "tlsMs": 604,
         "status": 959,
         "code": "HEAD_COMPLETED"
       },
@@ -64,14 +64,14 @@
       "host": "upos-sz-mirror08c.bilivideo.com",
       "dns": {
         "ok": true,
-        "elapsedMs": 1124,
+        "elapsedMs": 569,
         "A": 6,
         "AAAA": 0
       },
       "tls": {
         "ok": true,
-        "elapsedMs": 1551,
-        "tlsMs": 1367,
+        "elapsedMs": 2169,
+        "tlsMs": 1881,
         "status": 959,
         "code": "HEAD_COMPLETED"
       },
@@ -82,16 +82,16 @@
       "host": "upos-sz-mirror08h.bilivideo.com",
       "dns": {
         "ok": true,
-        "elapsedMs": 1281,
+        "elapsedMs": 351,
         "A": 6,
         "AAAA": 0
       },
       "tls": {
-        "ok": true,
-        "elapsedMs": 683,
-        "tlsMs": 458,
-        "status": 959,
-        "code": "HEAD_COMPLETED"
+        "ok": false,
+        "elapsedMs": 3002,
+        "tlsMs": null,
+        "status": null,
+        "code": "ETIMEDOUT"
       },
       "mediaUsable": "unknown",
       "mediaMbps": null
@@ -100,14 +100,14 @@
       "host": "upos-sz-mirror14b.bilivideo.com",
       "dns": {
         "ok": true,
-        "elapsedMs": 533,
+        "elapsedMs": 307,
         "A": 3,
         "AAAA": 2
       },
       "tls": {
         "ok": true,
-        "elapsedMs": 745,
-        "tlsMs": 498,
+        "elapsedMs": 724,
+        "tlsMs": 483,
         "status": 403,
         "code": "HEAD_COMPLETED"
       },
@@ -118,14 +118,14 @@
       "host": "upos-sz-mirrorali.bilivideo.com",
       "dns": {
         "ok": true,
-        "elapsedMs": 137,
+        "elapsedMs": 73,
         "A": 8,
         "AAAA": 0
       },
       "tls": {
         "ok": true,
-        "elapsedMs": 928,
-        "tlsMs": 718,
+        "elapsedMs": 2535,
+        "tlsMs": 2275,
         "status": 959,
         "code": "HEAD_COMPLETED"
       },
@@ -136,14 +136,14 @@
       "host": "upos-sz-mirroralib.bilivideo.com",
       "dns": {
         "ok": true,
-        "elapsedMs": 141,
+        "elapsedMs": 293,
         "A": 8,
         "AAAA": 0
       },
       "tls": {
         "ok": true,
-        "elapsedMs": 757,
-        "tlsMs": 519,
+        "elapsedMs": 2518,
+        "tlsMs": 2264,
         "status": 959,
         "code": "HEAD_COMPLETED"
       },
@@ -154,14 +154,14 @@
       "host": "upos-sz-mirroraliov.bilivideo.com",
       "dns": {
         "ok": true,
-        "elapsedMs": 199,
+        "elapsedMs": 66,
         "A": 8,
         "AAAA": 0
       },
       "tls": {
         "ok": true,
-        "elapsedMs": 248,
-        "tlsMs": 212,
+        "elapsedMs": 59,
+        "tlsMs": 36,
         "status": 403,
         "code": "HEAD_COMPLETED"
       },
@@ -172,14 +172,14 @@
       "host": "upos-sz-mirrorbd.bilivideo.com",
       "dns": {
         "ok": true,
-        "elapsedMs": 574,
+        "elapsedMs": 1157,
         "A": 10,
         "AAAA": 0
       },
       "tls": {
         "ok": true,
-        "elapsedMs": 1548,
-        "tlsMs": 641,
+        "elapsedMs": 724,
+        "tlsMs": 474,
         "status": 959,
         "code": "HEAD_COMPLETED"
       },
@@ -190,14 +190,14 @@
       "host": "upos-sz-mirrorbos.bilivideo.com",
       "dns": {
         "ok": true,
-        "elapsedMs": 622,
+        "elapsedMs": 855,
         "A": 10,
         "AAAA": 0
       },
       "tls": {
         "ok": true,
-        "elapsedMs": 1158,
-        "tlsMs": 921,
+        "elapsedMs": 713,
+        "tlsMs": 476,
         "status": 959,
         "code": "HEAD_COMPLETED"
       },
@@ -208,14 +208,14 @@
       "host": "upos-sz-mirrorcos.bilivideo.com",
       "dns": {
         "ok": true,
-        "elapsedMs": 413,
+        "elapsedMs": 276,
         "A": 10,
         "AAAA": 7
       },
       "tls": {
         "ok": true,
-        "elapsedMs": 835,
-        "tlsMs": 634,
+        "elapsedMs": 1164,
+        "tlsMs": 937,
         "status": 403,
         "code": "HEAD_COMPLETED"
       },
@@ -226,14 +226,14 @@
       "host": "upos-sz-mirrorcosov.bilivideo.com",
       "dns": {
         "ok": true,
-        "elapsedMs": 384,
-        "A": 15,
+        "elapsedMs": 68,
+        "A": 2,
         "AAAA": 0
       },
       "tls": {
         "ok": true,
-        "elapsedMs": 635,
-        "tlsMs": 534,
+        "elapsedMs": 146,
+        "tlsMs": 7,
         "status": 403,
         "code": "HEAD_COMPLETED"
       },
@@ -244,14 +244,14 @@
       "host": "upos-sz-mirrorhw.bilivideo.com",
       "dns": {
         "ok": true,
-        "elapsedMs": 818,
+        "elapsedMs": 495,
         "A": 6,
         "AAAA": 0
       },
       "tls": {
         "ok": true,
-        "elapsedMs": 944,
-        "tlsMs": 717,
+        "elapsedMs": 981,
+        "tlsMs": 736,
         "status": 959,
         "code": "HEAD_COMPLETED"
       },
@@ -262,14 +262,14 @@
       "host": "upos-sz-mirrorhwo1.bilivideo.com",
       "dns": {
         "ok": true,
-        "elapsedMs": 1113,
+        "elapsedMs": 827,
         "A": 6,
         "AAAA": 0
       },
       "tls": {
         "ok": true,
-        "elapsedMs": 938,
-        "tlsMs": 712,
+        "elapsedMs": 795,
+        "tlsMs": 547,
         "status": 959,
         "code": "HEAD_COMPLETED"
       },
